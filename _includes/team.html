@@ -44,7 +44,7 @@
       {% for person in alumni_entries %}
         <p class="alumni-list__item">
           <span class="alumni-list__name">{{ person.name }}</span>
-          {% if person.detail %}<span class="alumni-list__detail">, {{ person.detail }}</span>{% endif %}
+          {%- if person.detail %}<span class="alumni-list__detail">, {{ person.detail }}</span>{% endif %}
         </p>
       {% endfor %}
     </div>
